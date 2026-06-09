@@ -8,28 +8,44 @@ sdk_version: 4.44.1
 app_file: app.py
 pinned: true
 license: mit
+hardware: zero-a100
 ---
 
-# 🧠 DocuMind - 智能文档分析助手
+# 🧠 DocuMind - Smart Document Analyzer
 
-上传文档，AI将帮您分析、摘要和问答。
+> AI-powered document analysis and OCR tool | AI驱动的文档分析与OCR工具
 
-## 功能
+## ✨ Features | 功能特性
 
-- 📄 支持PDF、Word、TXT文档上传
-- 🔍 智能文档解析
-- 📝 自动生成摘要
-- 🤖 AI模型：GPT-2（1.5B参数）
-- 🌐 中英文双语支持
+| Feature | Description | 技术 |
+|---------|-------------|------|
+| 📄 Document Analysis | Parse PDF, Word, TXT files | PyPDF2, python-docx |
+| 🤖 AI Summary | Generate intelligent summaries | GPT-2 (1.5B) |
+| 🔍 OCR Recognition | Extract text from images | EasyOCR |
+| 🌐 Bilingual | Chinese & English support | - |
 
-## 技术栈
+## 🚀 Quick Start | 快速开始
 
-- **界面框架**：Gradio
-- **AI模型**：GPT-2（Hugging Face Transformers）
-- **文档解析**：PyPDF2, python-docx
+```bash
+pip install -r requirements.txt
+python app.py
+```
 
-## 黑客马拉松要求
+Open http://localhost:7860 | 打开 http://localhost:7860
 
-- ✅ 使用≤32B参数的AI模型（GPT-2，1.5B参数）
-- ✅ 使用Hugging Face生态系统
-- ✅ 部署到Hugging Face Spaces
+## 📋 Requirements | 要求
+
+- ✅ AI Model ≤ 32B params (GPT-2: 1.5B)
+- ✅ Hugging Face ecosystem
+- ✅ Deployed on HF Spaces
+
+## 🛠️ Tech Stack | 技术栈
+
+- **UI**: Gradio
+- **NLP**: GPT-2 (Hugging Face Transformers)
+- **OCR**: EasyOCR
+- **Document**: PyPDF2, python-docx
+
+## 📄 License
+
+MIT

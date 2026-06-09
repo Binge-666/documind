@@ -4,3 +4,6 @@ python-docx>=1.0.0
 transformers>=4.30.0
 torch>=2.0.0
 huggingface-hub>=0.20.0
+audioop-lts
+Pillow>=10.0.0
+easyocr
